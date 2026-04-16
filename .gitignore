@@ -1,0 +1,26 @@
+Content:                                                                                                             # Dataset (too large for GitHub)
+  data/
+
+  # Trained models (too large)
+  models/
+
+  # MLflow runs
+  mlruns/
+
+  # Python cache
+  __pycache__/
+  *.pyc
+  *.pyo
+  *.pyd
+  .Python
+
+  # Environment
+  .env
+  *.env
+
+  # Jupyter checkpoints
+  .ipynb_checkpoints/
+
+  # OS files
+  .DS_Store
+  Thumbs.db
